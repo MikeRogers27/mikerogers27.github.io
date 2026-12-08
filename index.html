@@ -25,10 +25,13 @@
   .section .intro { color:#bbb; margin:.6rem 0 0; font-size:.95rem; }
   .section .grid { max-width:none; margin:0; padding:1.5rem 0 0; }
   .refs { list-style:none; margin:0; padding:1.5rem 0 0; display:grid; gap:1rem; }
-  .refs li { background:#1c1c1c; border-radius:12px; padding:1rem 1.2rem; }
+  .refs li { background:#1c1c1c; border-radius:12px; padding:1rem 1.2rem;scroll-margin-top:1rem; }
+  .refs li:target { outline:2px solid #7cc4ff; }
   .refs .title { font-weight:600; }
   .refs .meta { color:#bbb; font-size:.9rem; margin:.25rem 0 .5rem; }
-  
+  .related { margin:.8rem 0 0; font-size:.85rem; color:#999; }
+  .related a { white-space:nowrap; }
+
   a { color:#7cc4ff; }
   footer { text-align:center; color:#777; font-size:.85rem; padding:3rem 1rem; }
 </style>
@@ -76,6 +79,7 @@
           and empowering artists in performance-driven animation using the latest AI facial tracking
           architectures. Used by many AAA games companies in production.</p>
         <a href="https://www.youtube.com/watch?v=Bo2_3SmWN_U">Launch video: Overview of Neural Net Processing Technology</a>
+        <p class="related">Related patent: <a href="#patent-10949649">US 10,949,649</a></p>
       </div>
     </article>
 
@@ -90,6 +94,7 @@
           and motion blur. Deployed as the Swerve iOS app with 60fps tracking on iPhone X, enabling
           full-body AR filters without depth sensors.</p>
         <a href="https://x.com/pudrescu/status/1329142962014486530">Alex Udrescu announcement</a>
+        <p class="related">Related patent: <a href="#patent-12299930">US 12,299,930</a></p>
       </div>
     </article>
 
@@ -125,6 +130,7 @@
           realism and robustness in representing physical products in real-time on mobile devices.
           The app won a 2015 Gold Clio and 8 Cannes Lions.</p>
         <a href="https://vimeo.com/215081705">Case study video</a>
+        <p class="related">Related patents: <a href="#patent-9460462">US 9,460,462</a> · <a href="#patent-9449412">US 9,449,412</a></p>
       </div>
     </article>
 
@@ -147,7 +153,6 @@
 
     <article class="card">
       <div class="media">
-        <!-- Replace VIDEO_ID with the SOEmote demo once you've picked one -->
         <iframe src="https://www.youtube.com/embed/FAt0WwwMVEQ"
                 title="SOEmote powered by Live Driver"
                 referrerpolicy="strict-origin-when-cross-origin"
@@ -166,7 +171,7 @@
         <a href="https://sony.mediaroom.com/2012-08-07-Sony-Online-Entertainment-Launches-Revolutionary-SOEmote-Today-In-EverQuest-II">SOEmote launch press release</a> ·
         <a href="https://www.engadget.com/2012/08/07/sony-takes-soemote-live-for-everquest-ii/">Engadget: SOEmote goes live</a> ·
         <a href="https://gamedeveloper.com/art/image-metrics-releases-real-time-facial-animation-sdk">Game Developer: SDK release</a>
-      </div>
+        <p class="related">Related patents: <a href="#patent-9129147">US 9,129,147</a> · <a href="#patent-9111134">US 9,111,134</a> · <a href="#patent-9104908">US 9,104,908</a></p>      </div>
     </article>
 
     <article class="card">
@@ -185,6 +190,7 @@
           tracked performance data.</p>
         <a href="https://www.youtube.com/watch?v=piJ4Zke7EUw">Photoreal Digital Actor overview</a> ·
         <a href="https://vgl.ict.usc.edu/Research/DigitalEmily">USC ICT project page</a>
+        <p class="related">Related patent: <a href="#patent-8269779">US 8,269,779</a></p>
       </div>
     </article>
 
@@ -214,12 +220,63 @@
 <section class="section" id="patents">
   <h2>Patents</h2>
   <ul class="refs">
-    <li>
-      <div class="title">Title of the patent</div>
-      <div class="meta">US X,XXX,XXX B2 · Granted Month Year · Inventors: A. Name, <strong>Your Name</strong>, B. Name</div>
-      <a href="https://patents.google.com/patent/USXXXXXXX">View on Google Patents</a>
+
+    <li id="patent-12299930">
+      <div class="title">Real-time body pose estimation system and method in unconstrained video</div>
+      <div class="meta">US 12,299,930 B2 · Granted May 13, 2025 · Inventors: Kevin Walker, <strong>Mike Rogers</strong>, Chris Bowles, Matthew Oakes, Mike Taylor, Vincent Drouard</div>
+      <p class="desc">Estimates 3D body pose from ordinary video: one neural network finds 2D body keypoints, a second estimates their depth, and a skeleton is then fitted to the resulting 3D points.</p>
+      <a href="https://patents.google.com/patent/US12299930B2">View on Google Patents</a>
     </li>
-    <!-- copy the <li> for each patent, newest first -->
+
+    <li id="patent-10949649">
+      <div class="title">Real-time tracking of facial features in unconstrained video</div>
+      <div class="meta">US 10,949,649 B2 · Granted Mar 16, 2021 · Inventors: Kevin Walker, <strong>Mike Rogers</strong>, Mike Taylor, Matthew Oakes, Vincent Drouard, Carl Moore</div>
+      <p class="desc">Real-time facial tracking that works in uncontrolled lighting, poses and cameras: a neural network finds a few landmarks, a 3D head model fills in the rest, and confidence scoring detects when tracking has failed.</p>
+      <a href="https://patents.google.com/patent/US10949649B2">View on Google Patents</a>
+    </li>
+
+    <li id="patent-9460462">
+      <div class="title">Monetization using video-based simulation of cosmetic products</div>
+      <div class="meta">US 9,460,462 · Granted Oct 4, 2016 · Inventors: Kevin Walker, <strong>Michael Rogers</strong>, Tomos G. Williams, Salil Deena</div>
+      <p class="desc">Lets a shopper see a chosen makeup look applied to their live image, then order the product.</p>
+      <a href="https://patents.google.com/patent/US9460462">View on Google Patents</a>
+    </li>
+
+    <li id="patent-9449412">
+      <div class="title">Adaptive, calibrated simulation of cosmetic products on consumer devices</div>
+      <div class="meta">US 9,449,412 · Granted Sep 20, 2016 · Inventors: <strong>Michael Rogers</strong>, Tomos G. Williams, Kevin Walker</div>
+      <p class="desc">Real-time makeup simulation that adapts to uncertain lighting and the user's own appearance.</p>
+      <a href="https://patents.google.com/patent/US9449412">View on Google Patents</a>
+    </li>
+
+    <li id="patent-9129147">
+      <div class="title">Optimal automatic capture of facial movements and expressions in video sequences</div>
+      <div class="meta">US 9,129,147 · Granted Sep 8, 2015 · Inventors: <strong>Michael Rogers</strong>, Kevin Walker, Tomos G. Williams, Martin De La Gorce, Martin Tosas</div>
+      <p class="desc">Tracks facial features across video frames by choosing the best-scoring set of tracks, for performance-driven animation.</p>
+      <a href="https://patents.google.com/patent/US9129147">View on Google Patents</a>
+    </li>
+
+    <li id="patent-9111134">
+      <div class="title">Building systems for tracking facial features across individuals and groups</div>
+      <div class="meta">US 9,111,134 · Granted Aug 18, 2015 · Inventors: <strong>Michael Rogers</strong>, Kevin Walker, Tomos G. Williams, Martin De La Gorce, Martin Tosas</div>
+      <p class="desc">Trained models that follow facial feature locations and expression parameters in video of a specific person.</p>
+      <a href="https://patents.google.com/patent/US9111134">View on Google Patents</a>
+    </li>
+
+    <li id="patent-9104908">
+      <div class="title">Building systems for adaptive tracking of facial features across individuals and groups</div>
+      <div class="meta">US 9,104,908 · Granted Aug 11, 2015 · Inventors: <strong>Michael Rogers</strong>, Tomos G. Williams, Kevin Walker, Salil Deena</div>
+      <p class="desc">An adaptive version of the facial tracking approach that works with a changing set of tracked features.</p>
+      <a href="https://patents.google.com/patent/US9104908">View on Google Patents</a>
+    </li>
+
+    <li id="patent-8269779">
+      <div class="title">Development tools for animated character rigging</div>
+      <div class="meta">US 8,269,779 · Granted Sep 18, 2012 · Inventors: <strong>Michael Rogers</strong>, Kevin Walker, Steven Caulkin, Gareth Edwards</div>
+      <p class="desc">Automatically transfers expressions and skin weights between animated character rigs.</p>
+      <a href="https://patents.google.com/patent/US8269779">View on Google Patents</a>
+    </li>
+
   </ul>
 </section>
 
