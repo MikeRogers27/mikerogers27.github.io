@@ -8,6 +8,9 @@
   body { font-family: system-ui, sans-serif; background:#111; color:#eee; margin:0; line-height:1.5; }
   header { text-align:center; padding:3rem 1rem 1rem; }
   header p { color:#bbb; }
+  html { scroll-behavior:smooth; }
+  nav { display:flex; gap:1.4rem; justify-content:center; flex-wrap:wrap; margin-top:.8rem; }
+  
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
           gap:1.5rem; max-width:1200px; margin:auto; padding:1.5rem; }
   .card { background:#1c1c1c; border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
@@ -17,164 +20,224 @@
   .date { font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:#7cc4ff; }
   .card h3 { margin:.2rem 0 .5rem; }
   .card p { margin:0 0 .7rem; color:#bbb; font-size:.95rem; }
+  .section { max-width:1200px; margin:0 auto; padding:2.5rem 1.5rem 0; }
+  .section h2 { font-size:1.5rem; margin:0; padding-bottom:.5rem; border-bottom:1px solid #2a2a2a; }
+  .section .intro { color:#bbb; margin:.6rem 0 0; font-size:.95rem; }
+  .section .grid { max-width:none; margin:0; padding:1.5rem 0 0; }
+  .refs { list-style:none; margin:0; padding:1.5rem 0 0; display:grid; gap:1rem; }
+  .refs li { background:#1c1c1c; border-radius:12px; padding:1rem 1.2rem; }
+  .refs .title { font-weight:600; }
+  .refs .meta { color:#bbb; font-size:.9rem; margin:.25rem 0 .5rem; }
+  
   a { color:#7cc4ff; }
+  footer { text-align:center; color:#777; font-size:.85rem; padding:3rem 1rem; }
 </style>
 </head>
 <body>
 <header>
   <h1>Dr Mike Rogers</h1>
   <p>RESEARCH SCIENTIST, ENGINEER, TEAM LEAD · GEN-AI, COMPUTER VISION, MACHINE LEARNING · <a href="mailto:mike@mike-rogers.org">Contact</a> · <a href="cv.pdf">Resume (PDF)</a></p>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#patents">Patents</a>
+    <a href="#publications">Publications</a>
+  </nav>
 </header>
 
-<main class="grid">
-
-  <article class="card">
-    <div class="media">
-      <iframe src="https://www.youtube.com/embed/Bo2_3SmWN_U"
-              title="Faceware Portal launch video" 
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2022 – Present</div>
-      <h3>Faceware Portal: Cloud-based AI Powered Artist Tools</h3>
-      <p>Faceware's cloud-based, AI-automated facial performance analysis tool, streamlining production
-         and empowering artists in performance-driven animation using the latest AI facial tracking
-         architectures. Used by many AAA games companies in production.</p>
-      <a href="https://www.youtube.com/watch?v=Bo2_3SmWN_U">Launch video: Overview of Neural Net Processing Technology</a>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="media">
-      <!-- Replace with a screenshot, GIF or short looping clip, e.g. images/swerve.gif -->
-      <img src="images/swerve.jpg" alt="Swerve full-body AR app" loading="lazy">
-    </div>
-    <div class="info">
-      <div class="date">2020</div>
-      <h3>Swerve: Full Body AR</h3>
-      <p>Built real-time mobile 3D body pose estimation from single-camera input, handling occlusions
-         and motion blur. Deployed as the Swerve iOS app with 60fps tracking on iPhone X, enabling
-         full-body AR filters without depth sensors.</p>
-      <a href="https://x.com/pudrescu/status/1329142962014486530">Alex Udrescu announcement</a>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="media">
-      <iframe src="https://www.youtube.com/embed/AunPalabQR8"
-              title="SPEQS: AR eyewear virtual try-on app"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2017</div>
-      <h3>SPEQS: AR Eyewear Virtual Try-on App</h3>
-      <p>Virtual try-on app for glasses, released in Australia, letting customers try on and buy
-         eyewear using just their phone. I created the head pose tracking technology underpinning
-         the application, and my team and I built the 3D virtual AR try-on experience.</p>
-      <a href="https://www.youtube.com/watch?v=AunPalabQR8">SPEQS app video</a> ·
-      <a href="https://www.businessnews.com.au/Company/Speqs/News">Business News coverage</a>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="media">
-      <iframe src="https://player.vimeo.com/video/215081705"
-              title="L'Oreal Makeup Genius case study"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2015 – 2017</div>
-      <h3>L'Oreal Makeup Genius: Virtual Makeup Try-on</h3>
-      <p>The first mobile virtual makeup try-on technology, licensed by L'Oreal and acclaimed for its
-         realism and robustness in representing physical products in real-time on mobile devices.
-         The app won a 2015 Gold Clio and 8 Cannes Lions.</p>
-      <a href="https://vimeo.com/215081705">Case study video</a>
-    </div>
-  </article>
-
-  <article class="card">
-    <div class="media">
-      <iframe src="https://player.vimeo.com/video/215107481"
-              title="Nissan DieHard Fan TV ad"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2012 – 2018</div>
-      <h3>Mojo Masks / Hooya / Nissan DieHard Fan: Social AR</h3>
-      <p>Pioneering social AR technology deployed on mobile devices, which formed the basis for
-         award-winning applications and activations, and was acquired by Baidu in 2018.</p>
-      <a href="https://vimeo.com/215083822">Two Ways To Hooya demo</a> ·
-      <a href="https://vimeo.com/215107481">Nissan DieHard Fan TV ad</a>
-    </div>
-  </article>
+<main>
+<section class="section" id="projects">
+  <h2>Professional Technology Development</h2>
+  <p class="intro">Selected products and research from 2006 to the present, newest first.</p>
+  <div class="grid">
 
     <article class="card">
-    <div class="media">
-      <!-- Replace VIDEO_ID with the SOEmote demo once you've picked one -->
-      <iframe src="https://www.youtube.com/embed/FAt0WwwMVEQ"
-              title="SOEmote powered by Live Driver"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2012 – Present</div>
-      <h3>LiveDriverSDK: Real-time Facial Performance Capture and Animation Library</h3>
-      <!-- Check the CES year below: sources place the Sandy Bridge launch at CES 2011 -->
-      <p>Real-time, on-device software library that tracks facial features and produces animation
-         parameters to drive a 3D character or an AR effect. Robust enough to run on consumer devices
-         in unconstrained capture scenarios, this was one of the first real-time facial trackers on the
-         market and was presented on-stage during Intel's launch of Sandy Bridge CPUs at CES 2012.
-        First shown publicly in my talk at Edinburgh Interactive 2011, ahead of the SDK launch.</p>
-      <a href="https://mcvuk.com/development-news/your-face-is-animations-future-image-metrics">MCV Edinburgh Interactive 2011 coverage</a>
-      <a href="https://sony.mediaroom.com/2012-08-07-Sony-Online-Entertainment-Launches-Revolutionary-SOEmote-Today-In-EverQuest-II">SOEmote launch press release</a> ·
-      <a href="https://www.engadget.com/2012/08/07/sony-takes-soemote-live-for-everquest-ii/">Engadget: SOEmote goes live</a> ·
-      <a href="https://gamedeveloper.com/art/image-metrics-releases-real-time-facial-animation-sdk">Game Developer: SDK release</a>
-    </div>
-  </article>
+      <div class="media">
+        <img src="images/manta.jpg" alt="MantaLabs.ai" loading="lazy">
+      </div>
+      <div class="info">
+        <div class="date">2025 – Present</div>
+        <h3>MantaLabs.ai: Generative-AI Powered Facial Animation</h3>
+        <p>TODO</p>
+        <a href="https://mantalabs.ai">MantaLabs.ai company website</a>
+      </div>
+    </article>
 
-  <article class="card">
-    <div class="media">
-      <iframe src="https://www.youtube.com/embed/piJ4Zke7EUw"
-              title="Digital Emily Project: Photoreal Digital Actor overview"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2009</div>
-      <h3>Digital Emily Project: Photoreal Virtual Humans</h3>
-      <p>Developed character rigging and retargeting technology for Digital Emily, the first photoreal
-         digital human demonstration, which continues to influence the field. Solved rig transfer and
-         performance mapping challenges that enabled believable synthetic facial animation from
-         tracked performance data.</p>
-      <a href="https://www.youtube.com/watch?v=piJ4Zke7EUw">Photoreal Digital Actor overview</a> ·
-      <a href="https://vgl.ict.usc.edu/Research/DigitalEmily">USC ICT project page</a>
-    </div>
-  </article>
+    <article class="card">
+      <div class="media">
+        <iframe src="https://www.youtube.com/embed/Bo2_3SmWN_U"
+                title="Faceware Portal launch video" 
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2022 – Present</div>
+        <h3>Faceware Portal: Cloud-based AI Powered Artist Tools</h3>
+        <p>Faceware's cloud-based, AI-automated facial performance analysis tool, streamlining production
+          and empowering artists in performance-driven animation using the latest AI facial tracking
+          architectures. Used by many AAA games companies in production.</p>
+        <a href="https://www.youtube.com/watch?v=Bo2_3SmWN_U">Launch video: Overview of Neural Net Processing Technology</a>
+      </div>
+    </article>
 
-  <article class="card">
-    <div class="media">
-      <iframe src="https://www.youtube.com/embed/q1Uo83SnIgs"
-              title="Faceware Retargeter: Performance Driven Animation Artist Tools"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen loading="lazy"></iframe>
-    </div>
-    <div class="info">
-      <div class="date">2006 – Present</div>
-      <h3>Faceware Retargeter: Performance Driven Animation Artist Tools</h3>
-      <p>Tools built around computer vision and machine learning technologies to empower artists.
-         These tools have set industry standards for performance-driven animation, utilized in
-         hundreds of major games and films since Rockstar's GTA IV and was used for the facial
-         animation in the 2009 Academy Award Best Visual Effects winning The Curious Case of
-         Benjamin Button.</p>
-        <a href="https://facewaretech.com/">Faceware Technologies company website</a> ·
-        <a href="https://www.fxguide.com/fxfeatured/the_curious_case_of_aging_visual_effects/">fxguide: Curious Case of Aging Visual Effects</a>
-    </div>
-  </article>
+    <article class="card">
+      <div class="media">
+        <img src="images/swerve.jpg" alt="Swerve full-body AR app" loading="lazy">
+      </div>
+      <div class="info">
+        <div class="date">2020</div>
+        <h3>Swerve: Full Body AR</h3>
+        <p>Built real-time mobile 3D body pose estimation from single-camera input, handling occlusions
+          and motion blur. Deployed as the Swerve iOS app with 60fps tracking on iPhone X, enabling
+          full-body AR filters without depth sensors.</p>
+        <a href="https://x.com/pudrescu/status/1329142962014486530">Alex Udrescu announcement</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media">
+        <iframe src="https://www.youtube.com/embed/AunPalabQR8"
+                title="SPEQS: AR eyewear virtual try-on app"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2017</div>
+        <h3>SPEQS: AR Eyewear Virtual Try-on App</h3>
+        <p>Virtual try-on app for glasses, released in Australia, letting customers try on and buy
+          eyewear using just their phone. I created the head pose tracking technology underpinning
+          the application, and my team and I built the 3D virtual AR try-on experience.</p>
+        <a href="https://www.youtube.com/watch?v=AunPalabQR8">SPEQS app video</a> ·
+        <a href="https://www.businessnews.com.au/Company/Speqs/News">Business News coverage</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media">
+        <iframe src="https://player.vimeo.com/video/215081705"
+                title="L'Oreal Makeup Genius case study"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2015 – 2017</div>
+        <h3>L'Oreal Makeup Genius: Virtual Makeup Try-on</h3>
+        <p>The first mobile virtual makeup try-on technology, licensed by L'Oreal and acclaimed for its
+          realism and robustness in representing physical products in real-time on mobile devices.
+          The app won a 2015 Gold Clio and 8 Cannes Lions.</p>
+        <a href="https://vimeo.com/215081705">Case study video</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media">
+        <iframe src="https://player.vimeo.com/video/215107481"
+                title="Nissan DieHard Fan TV ad"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="fullscreen; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2012 – 2018</div>
+        <h3>Mojo Masks / Hooya / Nissan DieHard Fan: Social AR</h3>
+        <p>Pioneering social AR technology deployed on mobile devices, which formed the basis for
+          award-winning applications and activations, and was acquired by Baidu in 2018.</p>
+        <a href="https://vimeo.com/215083822">Two Ways To Hooya demo</a> ·
+        <a href="https://vimeo.com/215107481">Nissan DieHard Fan TV ad</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media">
+        <!-- Replace VIDEO_ID with the SOEmote demo once you've picked one -->
+        <iframe src="https://www.youtube.com/embed/FAt0WwwMVEQ"
+                title="SOEmote powered by Live Driver"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2012 – Present</div>
+        <h3>LiveDriverSDK: Real-time Facial Performance Capture and Animation Library</h3>
+        <!-- Check the CES year below: sources place the Sandy Bridge launch at CES 2011 -->
+        <p>Real-time, on-device software library that tracks facial features and produces animation
+          parameters to drive a 3D character or an AR effect. Robust enough to run on consumer devices
+          in unconstrained capture scenarios, this was one of the first real-time facial trackers on the
+          market and was presented on-stage during Intel's launch of Sandy Bridge CPUs at CES 2012.
+          First shown publicly in my talk at Edinburgh Interactive 2011, ahead of the SDK launch.</p>
+        <a href="https://mcvuk.com/development-news/your-face-is-animations-future-image-metrics">MCV Edinburgh Interactive 2011 coverage</a>
+        <a href="https://sony.mediaroom.com/2012-08-07-Sony-Online-Entertainment-Launches-Revolutionary-SOEmote-Today-In-EverQuest-II">SOEmote launch press release</a> ·
+        <a href="https://www.engadget.com/2012/08/07/sony-takes-soemote-live-for-everquest-ii/">Engadget: SOEmote goes live</a> ·
+        <a href="https://gamedeveloper.com/art/image-metrics-releases-real-time-facial-animation-sdk">Game Developer: SDK release</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media">
+        <iframe src="https://www.youtube.com/embed/piJ4Zke7EUw"
+                title="Digital Emily Project: Photoreal Digital Actor overview"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2009</div>
+        <h3>Digital Emily Project: Photoreal Virtual Humans</h3>
+        <p>Developed character rigging and retargeting technology for Digital Emily, the first photoreal
+          digital human demonstration, which continues to influence the field. Solved rig transfer and
+          performance mapping challenges that enabled believable synthetic facial animation from
+          tracked performance data.</p>
+        <a href="https://www.youtube.com/watch?v=piJ4Zke7EUw">Photoreal Digital Actor overview</a> ·
+        <a href="https://vgl.ict.usc.edu/Research/DigitalEmily">USC ICT project page</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="media">
+        <iframe src="https://www.youtube.com/embed/q1Uo83SnIgs"
+                title="Faceware Retargeter: Performance Driven Animation Artist Tools"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen loading="lazy"></iframe>
+      </div>
+      <div class="info">
+        <div class="date">2006 – Present</div>
+        <h3>Faceware Retargeter: Performance Driven Animation Artist Tools</h3>
+        <p>Tools built around computer vision and machine learning technologies to empower artists.
+          These tools have set industry standards for performance-driven animation, utilized in
+          hundreds of major games and films since Rockstar's GTA IV and was used for the facial
+          animation in the 2009 Academy Award Best Visual Effects winning The Curious Case of
+          Benjamin Button.</p>
+          <a href="https://facewaretech.com/">Faceware Technologies company website</a> ·
+          <a href="https://www.fxguide.com/fxfeatured/the_curious_case_of_aging_visual_effects/">fxguide: Curious Case of Aging Visual Effects</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section class="section" id="patents">
+  <h2>Patents</h2>
+  <ul class="refs">
+    <li>
+      <div class="title">Title of the patent</div>
+      <div class="meta">US X,XXX,XXX B2 · Granted Month Year · Inventors: A. Name, <strong>Your Name</strong>, B. Name</div>
+      <a href="https://patents.google.com/patent/USXXXXXXX">View on Google Patents</a>
+    </li>
+    <!-- copy the <li> for each patent, newest first -->
+  </ul>
+</section>
+
+<section class="section" id="publications">
+  <h2>Publications</h2>
+  <ul class="refs">
+    <li>
+      <div class="title">Title of the paper</div>
+      <div class="meta">A. Name, <strong>Your Name</strong>, B. Name · Venue or Journal, Year</div>
+      <a href="https://doi.org/XX.XXXX/XXXXX">DOI</a> · <a href="papers/paper.pdf">PDF</a>
+    </li>
+    <!-- copy the <li> for each publication, newest first -->
+  </ul>
+</section>
 
 </main>
+
+<footer>© Dr Mike Rogers</footer>
+
 </body>
 </html>
