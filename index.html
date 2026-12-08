@@ -5,16 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Mike Rogers – Showreel</title>
 <style>
-  body { font-family: system-ui, sans-serif; background:#111; color:#eee; margin:0; }
+  body { font-family: system-ui, sans-serif; background:#111; color:#eee; margin:0; line-height:1.5; }
   header { text-align:center; padding:3rem 1rem 1rem; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  header p { color:#bbb; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(340px,1fr));
           gap:1.5rem; max-width:1200px; margin:auto; padding:1.5rem; }
-  .card { background:#1c1c1c; border-radius:12px; overflow:hidden; }
-  .card .video { aspect-ratio:16/9; }
-  .card iframe, .card video { width:100%; height:100%; border:0; }
-  .card .info { padding:1rem; }
-  .card h3 { margin:0 0 .4rem; }
-  .card p { margin:0 0 .6rem; color:#bbb; font-size:.95rem; }
+  .card { background:#1c1c1c; border-radius:12px; overflow:hidden; display:flex; flex-direction:column; }
+  .media { aspect-ratio:16/9; background:#000; }
+  .media iframe, .media img, .media video { width:100%; height:100%; border:0; object-fit:cover; display:block; }
+  .info { padding:1rem 1.1rem 1.2rem; }
+  .date { font-size:.8rem; letter-spacing:.06em; text-transform:uppercase; color:#7cc4ff; }
+  .card h3 { margin:.2rem 0 .5rem; }
+  .card p { margin:0 0 .7rem; color:#bbb; font-size:.95rem; }
   a { color:#7cc4ff; }
 </style>
 </head>
@@ -25,16 +27,39 @@
 </header>
 
 <main class="grid">
+
   <article class="card">
-    <div class="video">
-      <iframe src="https://www.youtube.com/embed/VIDEO_ID" allowfullscreen loading="lazy"></iframe>
+    <div class="media">
+      <iframe src="https://www.youtube.com/embed/Bo2_3SmWN_U"
+              title="Faceware Portal launch video" 
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen loading="lazy"></iframe>
     </div>
     <div class="info">
-      <h3>Project Name (2023)</h3>
-      <p>What it was, your role, and the tech or tools used.</p>
-      <a href="https://github.com/you/project">Code</a> · <a href="https://example.com">Live</a>
+      <div class="date">2022 – Present</div>
+      <h3>Faceware Portal: Cloud-based AI Powered Artist Tools</h3>
+      <p>Faceware's cloud-based, AI-automated facial performance analysis tool, streamlining production
+         and empowering artists in performance-driven animation using the latest AI facial tracking
+         architectures. Used by many AAA games companies in production.</p>
+      <a href="https://www.youtube.com/watch?v=Bo2_3SmWN_U">Launch video: Overview of Neural Net Processing Technology</a>
     </div>
   </article>
+
+  <article class="card">
+    <div class="media">
+      <!-- Replace with a screenshot, GIF or short looping clip, e.g. images/swerve.gif -->
+      <img src="images/swerve.jpg" alt="Swerve full-body AR app" loading="lazy">
+    </div>
+    <div class="info">
+      <div class="date">2020</div>
+      <h3>Swerve: Full Body AR</h3>
+      <p>Built real-time mobile 3D body pose estimation from single-camera input, handling occlusions
+         and motion blur. Deployed as the Swerve iOS app with 60fps tracking on iPhone X, enabling
+         full-body AR filters without depth sensors.</p>
+      <a href="https://x.com/pudrescu/status/1329142962014486530">Alex Udrescu announcement</a>
+    </div>
+  </article>
+
   <!-- copy the <article> block for each project -->
 </main>
 </body>
